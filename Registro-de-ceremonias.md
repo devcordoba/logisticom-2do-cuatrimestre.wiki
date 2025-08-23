@@ -52,8 +52,8 @@ En el proyecto **LogistiCom**, cada miembro del equipo tiene un rol definido den
 
 | Rol | Nombre | Responsabilidades |
 |-----|--------|-----------------|
-| Product Owner | [Nombre] | Gestiona el Product Backlog, prioriza historias de usuario y valida entregables. |
-| Scrum Master | [Nombre] | Facilita ceremonias, supervisa flujo de trabajo y merges en GitHub. |
+| Product Owner | Gonzalo Nicolás Quiroga | Gestiona el Product Backlog, prioriza historias de usuario y valida entregables. |
+| Scrum Master | Lanfranco Darel Caballero | Facilita ceremonias, supervisa flujo de trabajo y merges en GitHub. |
 | Developer | Lanfranco Darel Caballero | Desarrollo de funcionalidades asignadas y pruebas unitarias. |
 | Developer | Tomás Agustín Huespe | Desarrollo de funcionalidades asignadas y documentación técnica. |
 | Developer | Gonzalo Nicolás Quiroga | Desarrollo de funcionalidades asignadas y testing. |

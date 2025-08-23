@@ -46,6 +46,23 @@ Dos módulos principales:
 
 Ambos trabajan integrados sobre base de datos relacional, asegurando trazabilidad de todas las operaciones.
 
+## Documentación de Roles y Responsabilidades
+
+En el proyecto **LogistiCom**, cada miembro del equipo tiene un rol definido dentro del marco de Scrum, con responsabilidades específicas:
+
+| Rol | Nombre | Responsabilidades |
+|-----|--------|-----------------|
+| Product Owner | [Nombre] | Gestiona el Product Backlog, prioriza historias de usuario y valida entregables. |
+| Scrum Master | [Nombre] | Facilita ceremonias, supervisa flujo de trabajo y merges en GitHub. |
+| Developer | Lanfranco Darel Caballero | Desarrollo de funcionalidades asignadas y pruebas unitarias. |
+| Developer | Tomás Agustín Huespe | Desarrollo de funcionalidades asignadas y documentación técnica. |
+| Developer | Gonzalo Nicolás Quiroga | Desarrollo de funcionalidades asignadas y testing. |
+| Developer | Ángel Nicolás Rivero | Desarrollo de funcionalidades asignadas y soporte en integración. |
+| Developer | Verónica Analía Gagliardi | Testing, documentación, asistencia en desarrollo y revisión de pull requests. |
+| Developer | Tobias Molina | Desarrollo de funcionalidades asignadas y soporte en integración. |
+
+> Nota: Los roles pueden solaparse según las necesidades del sprint y se espera colaboración entre todos los integrantes del equipo.
+
 ### Funciones principales
 
 #### Web App – Administración

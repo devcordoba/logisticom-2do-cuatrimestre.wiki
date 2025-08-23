@@ -1,5 +1,43 @@
 # LogistiCom
 
+### Propósito
+LogistiCom es un sistema de gestión para empresas que trabajan con **comisiones de paquetería**, permitiendo la visualización organizada de datos, administración diaria, trazabilidad de envíos y control financiero básico.
+
+### Alcance del sistema
+- Gestión de usuarios y conductores.
+- Registro, modificación y eliminación de vehículos.
+- Registro de viajes y cálculo de comisiones.
+- Gestión de ingresos, egresos y carteras.
+- Registro y consulta de mantenimientos de vehículos.
+- Plataforma web y app multiplataforma para conductores.
+
+El sistema consta de dos módulos principales:
+
+1. **Web App – Administración:** Panel central para supervisión y gestión.
+2. **App Multiplataforma – Conductores:** Registro de viajes y visualización de comisiones.
+
+---
+
+## Equipo de desarrollo
+| Nombre | Rol |
+|--------|-----|
+| Lanfranco Darel Caballero | Developer |
+| Tomás Agustín Huespe | Developer |
+| Gonzalo Nicolás Quiroga | Developer |
+| Ángel Nicolás Rivero | Developer |
+| Verónica Analía Gagliardi | Developer |
+| Tobias Molina | Developer |
+| Gonzalo Nicolás Quiroga | Product Owner |
+| Lanfranco Darel Caballero | Scrum Master |
+
+---
+## Tecnologías
+- Lenguajes/herramientas: Wordpress inc, XAMPP, Docker (A definir ...)
+- Base de datos: MariaDB  
+- Control de versiones: GitHub  
+
+---
+
 # 🏁 Sprint 0 – Planificación
 
 ## 🎯 Objetivo del Sprint 0

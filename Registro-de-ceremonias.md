@@ -11,6 +11,7 @@ Preparar la base del proyecto: documentación inicial, setup del repositorio, mo
 Las historias de usuario ya están definidas y cargadas como *issues*.  
 Se organizarán en **milestones** según módulos:
 
+- Sprint 0
 - MVP Administración  
 - Gestión de Mantenimiento  
 - Finanzas  

@@ -34,7 +34,7 @@ LogistiCom es un sistema de gestión para empresas que trabajan con **comisiones
 
 ### Referencias
 - IEEE Std 830-1998, Software Requirements Specification.
-- GitHub Repository: [link al repo]
+- GitHub Repository: [Logisticom-2do](https://github.com/devcordoba/logisticom-2do-cuatrimestre/)
 
 ---
 

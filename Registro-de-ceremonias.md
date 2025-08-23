@@ -1,6 +1,5 @@
 # LogistiCom
 
-### Propósito
 LogistiCom es un sistema de gestión para empresas que trabajan con **comisiones de paquetería**, permitiendo la visualización organizada de datos, administración diaria, trazabilidad de envíos y control financiero básico.
 
 ### Alcance del sistema

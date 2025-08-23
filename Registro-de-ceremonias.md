@@ -230,6 +230,8 @@ classDiagram
     Finanzas "1" -- "*" Cartera
 ```
 
+### Diagrama ER (Mermaid)
+
 ```mermaid
 erDiagram
     USUARIO {

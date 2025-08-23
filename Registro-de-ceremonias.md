@@ -7,13 +7,13 @@ classDiagram
       -nombre: string
       -email: string
       -password: string
-      -rol: enum {ADMIN, CONDUCTOR}
+      -rol: string  <<ADMIN | CONDUCTOR>>
       +login()
       +logout()
     }
 
     class Administrador {
-      -permisos: string[]
+      -permisos: string  <<lista>>
     }
 
     class Conductor {
@@ -29,8 +29,8 @@ classDiagram
       -matricula: string
       -marca: string
       -modelo: string
-      -año: int
-      -estado: enum {Activo, Inactivo}
+      -anio: int
+      -estado: string <<Activo | Inactivo>>
       +asignarConductor()
       +actualizarEstado()
     }
@@ -49,7 +49,7 @@ classDiagram
       -destino: string
       -fecha: date
       -distancia: float
-      -estado: enum {Pendiente, Finalizado, Cancelado}
+      -estado: string <<Pendiente | Finalizado | Cancelado>>
       +crear()
       +modificar()
       +cancelar()
@@ -58,14 +58,14 @@ classDiagram
     class Comision {
       -id: int
       -monto: float
-      -estado: enum {Pendiente, Pagada, Reclamada}
+      -estado: string <<Pendiente | Pagada | Reclamada>>
       +calcular()
       +reclamar()
     }
 
     class Finanzas {
       -id: int
-      -tipo: enum {Ingreso, Egreso}
+      -tipo: string <<Ingreso | Egreso>>
       -monto: float
       -fecha: date
       -descripcion: string
@@ -88,6 +88,7 @@ classDiagram
     Administrador "1" -- "*" Vehiculo
     Vehiculo "1" -- "*" Mantenimiento
     Finanzas "1" -- "*" Cartera
+
 
 ```
 

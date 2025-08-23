@@ -1,4 +1,4 @@
-# LogistiCom – Documento de Requisitos (IEEE 830)
+# LogistiCom
 
 ## Tabla de Contenidos
 1. [Introducción](#introducción)

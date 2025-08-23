@@ -132,8 +132,6 @@ Ambos módulos trabajan integrados sobre base de datos relacional, asegurando tr
 
 ## Apéndices
 - Diagramas UML y DER: se incluyen en la sección de Diagramas.
-- Glosario técnico.
-- Referencias IEEE y documentación interna.
 
 ---
 

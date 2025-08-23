@@ -213,7 +213,7 @@ classDiagram
     Administrador "1" -- "*" Vehiculo
     Vehiculo "1" -- "*" Mantenimiento
     Finanzas "1" -- "*" Cartera
-
+```
 
 # 🏁 Sprint 0 – Planificación
 

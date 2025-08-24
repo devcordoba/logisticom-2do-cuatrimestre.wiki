@@ -20,14 +20,12 @@ El sistema consta de dos módulos principales:
 ## Equipo de desarrollo
 | Nombre | Rol |
 |--------|-----|
-| Lanfranco Darel Caballero | Developer |
 | Tomás Agustín Huespe | Developer |
-| Gonzalo Nicolás Quiroga | Developer |
 | Ángel Nicolás Rivero | Developer |
 | Verónica Analía Gagliardi | Developer |
 | Tobias Molina | Developer |
-| Gonzalo Nicolás Quiroga | Product Owner |
-| Lanfranco Darel Caballero | Scrum Master |
+| Gonzalo Nicolás Quiroga | Product Owner/Developer |
+| Lanfranco Darel Caballero | Scrum Master/Developer |
 
 ---
 ## Tecnologías
@@ -84,28 +82,6 @@ Tareas acordadas por el equipo para este sprint:
 | Daily Scrum | Registro breve diario de avances y bloqueos en Wiki o Kanban |
 | Sprint Review | Video demostrativo (5-10 min) y descripción de logros subido a Wiki y foro |
 | Sprint Retrospective | Registro de feedback, lecciones aprendidas y plan de mejoras en Wiki |
-
----
-
-## Cronograma de Sprints
-
-| Sprint | Fechas | Objetivo | Entregables |
-|--------|--------|----------|-------------|
-| Sprint 0 | DD/MM - DD/MM | Preparación de documentación inicial y setup del repositorio | IEEE 830, README, Diagramas UML y DER, Kanban/Issues/Milestones |
-| Sprint 1 | DD/MM - DD/MM | Implementación de MVP Administración – Gestión de usuarios y vehículos | Funcionalidades básicas de panel de control y registro de vehículos |
-| Sprint 2 | DD/MM - DD/MM | Gestión de viajes y comisiones para conductores | CRUD de viajes, visualización de comisiones |
-| Sprint 3 | DD/MM - DD/MM | Gestión financiera | Registro y visualización de ingresos, egresos y carteras |
-| Sprint 4 | DD/MM - DD/MM | Integración y pruebas finales | Ajustes, testing y entrega del producto |
-
-## 👥 Asignación de responsables
-
-| Tarea                        | Responsable |
-|------------------------------|-------------|
-| IEEE 830                     | Ana         |
-| README.md                    | Juan        |
-| Diagrama de Clases UML       | Pedro       |
-| DER                          | María       |
-| Configuración Kanban/Milestone | Juan      |
 
 ---
 

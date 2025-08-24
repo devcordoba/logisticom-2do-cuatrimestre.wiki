@@ -99,3 +99,10 @@ El resultado esperado de Sprint 0 es contar con:
 
 ---
 
+## Video SPRINT 0 - Daily:
+
+https://drive.google.com/file/d/1v9q63MRm3SBd90xPphJcDNpB3wvCRrLL/view?usp=sharing
+
+## Video SPRINT 0 - Review (Revisión):
+
+https://drive.google.com/file/d/1uJQ2LoecCYvSO6GUpc8BxTyT0-zZTa3a/view?usp=sharing

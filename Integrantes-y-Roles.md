@@ -3,7 +3,7 @@
 | Nombre | Rol | Usuario de Github |
 |--------|-----|-------------------|
 | Tomás Agustín Huespe | Developer | https://github.com/TeeMeeFe |
-| Ángel Nicolás Rivero | Developer |
+| Ángel Nicolás Rivero | Developer | https://github.com/angeliyo2025 |
 | Verónica Analía Gagliardi | Developer |
 | Tobias Molina | Developer |
 | Gonzalo Nicolás Quiroga | Product Owner/Developer | https://github.com/Gonzalo-Quiroga |

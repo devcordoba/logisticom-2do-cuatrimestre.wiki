@@ -112,7 +112,7 @@ El resultado esperado de Sprint 0 es contar con:
 
 ## 📝 Sprint 1 - Síntesis de la reunión
 
-En la reunión de planificación del Sprint 1, el equipo definió como objetivo implementar las primeras funcionalidades de **frontend** junto con el diseño como la implementación de la persistencia con base de datos en el **backend**.  
+En la reunión de planificación del Sprint 1, el equipo decidió que el objetivo era arrancar con las primeras funcionalidades: armar el frontend básico y meter la persistencia de datos con base de datos en el backend.
 
 Se acordó dividir el trabajo en tres bloques principales:  
 1. **Frontend**: desarrollo del sitio web navegable con al menos tres páginas (Landing/Home, Servicios/Productos con galería, y Contacto), aplicando estilos CSS y Bootstrap, asegurando diseño responsive.  

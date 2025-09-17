@@ -74,7 +74,7 @@ Tareas acordadas por el equipo para este sprint:
 
 ---
 
-📌 Historias de Usuario – Sprint 1
+## 📌 Historias de Usuario – Sprint 1
 
 Las historias de usuario se encuentran documentadas en el siguiente archivo:
 

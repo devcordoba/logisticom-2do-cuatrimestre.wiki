@@ -119,7 +119,7 @@ Se acordó dividir el trabajo en tres bloques principales:
 2. **Backend**: implementación de registro y login con diferenciación de roles (usuario y administrador), gestión básica de usuarios (visualización, edición, eliminación y asignación de roles) y ejecución desde consola.  
 3. **Base de datos**: diseño lógico y físico de las entidades principales (*Usuarios*, *Roles*, *Comisiones*), generación del script SQL con las tablas y relaciones, y documentación con diagramas DER, relacional y de clases.  
 
-Cada miembro del equipo asumió tareas específicas asociadas a los **issues creados en GitHub**, los cuales fueron organizados dentro de la **milestone Sprint 1** y vinculados a las **historias de usuario**.  
+Cada miembro del equipo asumió tareas específicas asociadas a los issues, los cuales fueron organizados dentro de la **milestone Sprint 1** y vinculados a las **historias de usuario**.  
 
 El resultado esperado del Sprint 1 es contar con:  
 

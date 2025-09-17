@@ -85,7 +85,7 @@ Las historias de usuario se encuentran documentadas en el siguiente archivo:
 
 
 
-## Entregables de Sprint
+## Entregables de los Sprint's
 
 | Ceremonia | Entregable |
 |-----------|------------|
@@ -96,7 +96,7 @@ Las historias de usuario se encuentran documentadas en el siguiente archivo:
 
 ---
 
-## 📝 Síntesis de la reunión
+## 📝 Sprint 0 - Síntesis de la reunión
 En la reunión de planificación del **Sprint 0**, el equipo definió como objetivo preparar la base documental y técnica del proyecto.  
 Se acordó dividir el trabajo en cuatro bloques: **Documentación inicial, Modelado, Organización en GitHub y Configuración del tablero Kanban**.  
 

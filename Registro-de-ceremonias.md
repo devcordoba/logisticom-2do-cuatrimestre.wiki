@@ -110,6 +110,26 @@ El resultado esperado de Sprint 0 es contar con:
 
 ---
 
+## 📝 Sprint 1 - Síntesis de la reunión
+
+En la reunión de planificación del Sprint 1, el equipo definió como objetivo implementar las primeras funcionalidades tanto de **frontend** como de **backend**, junto con el diseño y persistencia de la base de datos.  
+
+Se acordó dividir el trabajo en tres bloques principales:  
+1. **Frontend**: desarrollo del sitio web navegable con al menos tres páginas (Landing/Home, Servicios/Productos con galería, y Contacto), aplicando estilos CSS y Bootstrap, asegurando diseño responsive.  
+2. **Backend**: implementación de registro y login con diferenciación de roles (usuario y administrador), gestión básica de usuarios (visualización, edición, eliminación y asignación de roles) y ejecución desde consola.  
+3. **Base de datos**: diseño lógico y físico de las entidades principales (*Usuarios*, *Roles*, *Comisiones*), generación del script SQL con las tablas y relaciones, y documentación con diagramas DER, relacional y de clases.  
+
+Cada miembro del equipo asumió tareas específicas asociadas a los **issues creados en GitHub**, los cuales fueron organizados dentro de la **milestone Sprint 1** y vinculados a las **historias de usuario**.  
+
+El resultado esperado del Sprint 1 es contar con:  
+
+- Sitio web funcional y responsive con navegación básica (Home, Servicios, Contacto).  
+- Backend operativo por consola con registro, login y roles diferenciados.  
+- Funcionalidades de usuario estándar y administrador implementadas.  
+- Base de datos en MySQL con modelo relacional normalizado y script `database.sql` en el repositorio.  
+- Documentación actualizada con diagramas (DER, relacional y de clases).  
+
+
 ## Video SPRINT 0 - Daily:
 
 https://drive.google.com/file/d/1v9q63MRm3SBd90xPphJcDNpB3wvCRrLL/view?usp=sharing

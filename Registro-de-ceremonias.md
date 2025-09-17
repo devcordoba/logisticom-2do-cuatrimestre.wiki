@@ -29,8 +29,8 @@ El sistema consta de dos módulos principales:
 
 ---
 ## Tecnologías
-- Lenguajes/herramientas: Wordpress inc, XAMPP, Docker (A definir ...)
-- Base de datos: MariaDB  
+- Lenguajes/herramientas: Python, CSS, HTML, XAMPP, Docker
+- Base de datos: MySQL  
 - Control de versiones: GitHub  
 
 ---
@@ -72,6 +72,19 @@ Tareas acordadas por el equipo para este sprint:
 - [ ] Agrupar por **Milestones** (MVP Administración, Finanzas, etc.)  
 - [ ] Asignar responsables iniciales  
 
+---
+
+## ✅ Sprint Backlog – Sprint 1 - Historias de Usuario
+
+Las historias de usuario se encuentran documentadas en el siguiente archivo:
+
+[Historias_de_Usuario_Sprint1.xlsx](https://github.com/user-attachments/files/22374514/Historias_de_Usuario_Sprint1.xlsx)
+
+---
+
+
+
+
 ## Entregables de Sprint
 
 | Ceremonia | Entregable |
@@ -94,14 +107,6 @@ El resultado esperado de Sprint 0 es contar con:
 - `README.md` inicial  
 - Diagramas de clases y DER  
 - Tablero Kanban operativo con issues organizadas en milestones  
-
----
-
-## 📌 Historias de Usuario – Sprint 1
-
-Las historias de usuario se encuentran documentadas en el siguiente archivo:
-
-[Historias_de_Usuario_Sprint1.xlsx](https://github.com/user-attachments/files/22374514/Historias_de_Usuario_Sprint1.xlsx)
 
 ---
 

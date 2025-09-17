@@ -80,6 +80,7 @@ Las historias de usuario se encuentran documentadas en el siguiente archivo:
 
 [Historias_de_Usuario_Sprint1.xlsx](https://github.com/user-attachments/files/22374514/Historias_de_Usuario_Sprint1.xlsx)
 
+---
 
 ## Entregables de Sprint
 

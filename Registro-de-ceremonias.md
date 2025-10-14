@@ -82,9 +82,6 @@ Las historias de usuario se encuentran documentadas en el siguiente archivo:
 
 ---
 
-
-
-
 ## Entregables de los Sprint's
 
 | Ceremonia | Entregable |
@@ -129,9 +126,7 @@ El resultado esperado del Sprint 1 es contar con:
 - Base de datos en MySQL con modelo relacional normalizado y script `database.sql` en el repositorio.  
 - Documentación actualizada con diagramas (DER, relacional y de clases).  
 
-
 ---
-
 
 ## Video SPRINT 0 - Daily:
 
@@ -140,3 +135,40 @@ https://drive.google.com/file/d/1v9q63MRm3SBd90xPphJcDNpB3wvCRrLL/view?usp=shari
 ## Video SPRINT 0 - Review (Revisión):
 
 https://drive.google.com/file/d/1uJQ2LoecCYvSO6GUpc8BxTyT0-zZTa3a/view?usp=sharing
+
+---
+
+# 🏗️ Sprint 2 – Construcción final del proyecto web
+
+## Frontend
+
+- Producción del sitio web de la tienda navegable con estructura HTML, semántica, estilos CSS y Bootstrap.  
+  Páginas web requeridas como mínimo: Home, Quiénes Somos, Contacto, Galería de productos o servicios (mínimo 4 elementos), con posibilidad de acceder a la descripción de cada producto o servicio.  
+- Aplicar **Web Semántica** en toda la web (etiquetas HTML).  
+- Incorporar **favicon**.  
+- Formularios de **Login y Registro** con validaciones HTML y mensajes personalizados:  
+  - Validación de tipos de input (text, number, email, date, select).  
+  - `maxlength` y `minlength` en campos de nombres y apellido.  
+  - Validación de DNI: `min=1000000` y `max=99999999`.  
+- Formulario de **Contacto**: enviar correos mediante servicio SMTP.  
+
+### Validaciones específicas mediante JavaScript
+
+1. **Login:** validar usuario y contraseña (hardcodeadas). Si las credenciales son correctas, navegar a la landing page.  
+2. **Registro de Usuario:** validar que la contraseña y el reingreso sean iguales. Si las validaciones HTML y JS son correctas, navegar a la página de login.  
+
+- El código debe pasar validaciones de **W3C HTML y CSS**:  
+  - [HTML Validator](https://validator.w3.org/)  
+  - [CSS Validator](https://jigsaw.w3.org/css-validator/)  
+- Debe pasar **Lighthouse** (F12 → Lighthouse).  
+- Subir a producción el frontend en **GitHub Pages** o hosting remoto.
+
+---
+
+## Backend
+
+- Creación de la base de datos y entrega del **script SQL**.  
+- Modelo de **Caso de Uso** de cada modularización.  
+- **CRUD de Producto o Servicio** (Python, mínimo 1) y listados.  
+- Mostrar por consola listado de productos o servicios; al menos una consulta deberá usar **JOIN** entre tablas.  
+- Diagramas actualizados: **Clases, Modelo Relacional y DER**.  

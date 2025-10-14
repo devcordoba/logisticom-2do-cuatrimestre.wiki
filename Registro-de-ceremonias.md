@@ -172,3 +172,10 @@ https://drive.google.com/file/d/1uJQ2LoecCYvSO6GUpc8BxTyT0-zZTa3a/view?usp=shari
 - **CRUD de Producto o Servicio** (Python, mínimo 1) y listados.  
 - Mostrar por consola listado de productos o servicios; al menos una consulta deberá usar **JOIN** entre tablas.  
 - Diagramas actualizados: **Clases, Modelo Relacional y DER**.  
+
+
+[Modelo de caso de USO](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Modelos%20de%20Casos%20de%20uso.md)
+
+## Documentación
+
+[Documentación](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/)

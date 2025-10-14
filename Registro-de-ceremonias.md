@@ -217,10 +217,10 @@ El objetivo fue lograr un sistema estable, documentado y desplegado.
 
 | Documento | Enlace |
 |------------|--------|
-| IEEE 830 – Requerimientos | [Ver PDF](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/IEEE830.pdf) |
+| IEEE 830 – Requerimientos | [Ver DOCX](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Documento%20IEEE%20830.docx) - [Ver PDF](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Documento%20IEEE%20830.pdf) |
 | Diseño y Documentación de la Base de Datos | [Ver Markdown](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Dise%C3%B1o%20y%20Documentaci%C3%B3n%20de%20la%20Base%20de%20Datos.md) |
-| Diagrama DER | [Ver PDF](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/DER.pdf) |
-| Diagrama de Clases | [Ver PDF](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Clases.pdf) |
+| Diagrama DER | [Ver PDF](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/diagramas/Diagrama%20entidad-relaci%C3%B3n.pdf) |
+| Diagrama de Clases | [Ver PDF](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/diagramas/Diagrama%20de%20clases.pdf) |
 | Modelos de Casos de Uso | [Ver Markdown](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Modelos%20de%20Casos%20de%20uso.md) |
 
 ---

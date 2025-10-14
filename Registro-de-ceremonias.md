@@ -163,7 +163,10 @@ https://drive.google.com/file/d/1uJQ2LoecCYvSO6GUpc8BxTyT0-zZTa3a/view?usp=shari
 - Debe pasar **Lighthouse** (F12 → Lighthouse).  
 - Subir a producción el frontend en **GitHub Pages** o hosting remoto.
 
+
 [Link despliegue a GitHub Pages](https://devcordoba.github.io/logisticom-2do-cuatrimestre/)
+
+
 
 ---
 

@@ -138,152 +138,118 @@ https://drive.google.com/file/d/1uJQ2LoecCYvSO6GUpc8BxTyT0-zZTa3a/view?usp=shari
 
 ---
 
-## 📝 Sprint 2 – Construcción final del proyecto web
 
-### Frontend
+## 📝 Sprint 2 - Construcción Final del Proyecto Web  
+***Periodo:*** Octubre 2025  
+---
 
-- Producción del sitio web de la tienda navegable con estructura HTML, semántica, estilos CSS y Bootstrap.  
-  Páginas web requeridas como mínimo: Home, Quiénes Somos, Contacto, Galería de productos o servicios (mínimo 4 elementos), con posibilidad de acceder a la descripción de cada producto o servicio.  
-- Aplicar **Web Semántica** en toda la web (etiquetas HTML).  
-- Incorporar **favicon**.  
-- Formularios de **Login y Registro** con validaciones HTML y mensajes personalizados:  
-  - Validación de tipos de input (text, number, email, date, select).  
-  - `maxlength` y `minlength` en campos de nombres y apellido.  
-  - Validación de DNI: `min=1000000` y `max=99999999`.  
-- Formulario de **Contacto**: enviar correos mediante servicio SMTP.  
+### Objetivos:
 
-#### Validaciones específicas mediante JavaScript
-
-1. **Login:** validar usuario y contraseña (hardcodeadas). Si las credenciales son correctas, navegar a la landing page.  
-2. **Registro de Usuario:** validar que la contraseña y el reingreso sean iguales. Si las validaciones HTML y JS son correctas, navegar a la página de login.  
-
-- El código debe pasar validaciones de **W3C HTML y CSS**:  
-  - [HTML Validator](https://validator.w3.org/)  
-  - [CSS Validator](https://jigsaw.w3.org/css-validator/)  
-- Debe pasar **Lighthouse** (F12 → Lighthouse).  
-- Subir a producción el frontend en **GitHub Pages** o hosting remoto.
-
-[Link despliegue a GitHub Pages](https://devcordoba.github.io/logisticom-2do-cuatrimestre/)
+Consolidar el desarrollo full stack de **LogistiCom**, creando el frontend navegable, backend funcional, base de datos y documentación IEEE830.  
+El objetivo principal fue lograr un sistema estable con documentación coherente y despliegue funcional.
 
 ---
 
-### Backend
+### Sprint Planning  
+**Fecha:** 10/10/2025  
 
-- Creación de la base de datos y entrega del **script SQL**.  
-- Modelo de **Caso de Uso** de cada modularización.  
-- **CRUD de Producto o Servicio** (Python, mínimo 1) y listados.  
-- Mostrar por consola listado de productos o servicios; al menos una consulta deberá usar **JOIN** entre tablas.  
-- Diagramas actualizados: **Clases, Modelo Relacional y DER**.  
-
-[Modelo de caso de USO](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Modelos%20de%20Casos%20de%20uso.md)
-
-### Documentación
-
-[Documentación](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/)
+### Acuerdos tomados
+- Definir estructura del proyecto full stack (frontend + backend).  
+- Tomás y Ángel: HTML/JS del frontend.  
+- Verónica y Tobias: backend y base de datos.  
+- Gonzalo y Lanfranco: documentación, tablero Kanban y control de versiones.  
+- Se fijaron **fechas de revisión parcial** y **checklist de entregables**.  
+- Vincular issues y tareas (US/TK) con milestone “Sprint 2”.
 
 ---
 
-## 🗂 Sprint 2 – Gestión de Proyectos (Módulo Full Stack)
+### Dailys
 
-### Actualización del WIKI y participación del equipo
+### **11/10/2025**
+| Integrante | Avance | Bloqueos |
+|-------------|---------|-----------|
+| Tomás | Inicio del maquetado de Home y Contacto | Ninguno |
+| Ángel | Diseño de estilos CSS y prueba con Bootstrap | Ninguno |
+| Verónica | Configuración inicial de la base de datos MySQL | Ajuste de credenciales |
+| Tobias | Scripts Python para login y registro | Errores en rutas SQL |
+| Gonzalo | Revisión de WIKI y asignación de issues | Ninguno |
+| Lanfranco | Coordinación de tareas y actualización de Kanban | Ninguno |
 
-1. **Planning**
-   - Fecha: 10/10/2025
-   - Acuerdos tomados:
-     - Definir estructura de frontend y backend.
-     - Distribución de roles y responsabilidades: Tomás y Ángel en frontend; Verónica y Tobias en backend; Gonzalo y Lanfranco supervisión y documentación.
-     - Establecimiento de fechas de entrega parciales y revisión de historias de usuario.
-
-2. **Dailys**
-   - 11/10/2025:
-     - Tomás: Inicio de maquetado de Home y Contacto.
-     - Ángel: Diseño de estilos CSS y prueba de Bootstrap.
-     - Verónica: Configuración inicial de base de datos MySQL.
-     - Tobias: Desarrollo de scripts Python para login y registro.
-     - Gonzalo: Revisión de WIKI y asignación de issues.
-     - Lanfranco: Coordinación de tareas y actualización del tablero Kanban.
-   - 12/10/2025:
-     - Tomás: Finalización Home y Galería.
-     - Ángel: Ajustes responsive y validaciones JS.
-     - Verónica: Creación de tablas Usuarios, Roles y Comisiones.
-     - Tobias: Implementación CRUD de Usuarios.
-     - Gonzalo: Vinculación de tareas a historias de usuario.
-     - Lanfranco: Seguimiento de avances y bloqueos.
-
-3. **Review**
-   - Video demo (5 min) presentado el 13/10/2025 mostrando:
-     - Navegación funcional entre Home, Galería y Contacto.
-     - Login y registro de usuario operativos.
-     - Consulta de comisiones y listados de usuarios desde consola.
-   - Enlace: [Sprint 2 Review Video](https://drive.google.com/file/d/1examplelink/view?usp=sharing)
-
-4. **Retrospective**
-   - Evaluación de equipo:
-     - Tomás: Cumplió objetivos de frontend, recomienda mejor planificación de CSS.
-     - Ángel: Buen avance en validaciones, sugiere automatizar pruebas JS.
-     - Verónica: Base de datos lista, recomienda normalizar algunas tablas.
-     - Tobias: Backend operativo, mejorar documentación de scripts.
-     - Gonzalo: Coordinación efectiva, propone seguimiento más diario de tareas.
-     - Lanfranco: Kanban actualizado, sugiere reuniones más cortas.
-
-5. **Novedades del equipo**
-   - Se agregaron nuevos íconos y favicon en frontend.
-   - Se corrigieron errores menores en validaciones de registro.
-   - Script SQL actualizado con relaciones JOIN.
-
-6. **Enlaces de documentación actualizada**
-   - [IEEE 830 – Requerimientos](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/IEEE830.pdf)
-   - [Diagrama DER actualizado](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/DER.pdf)
-   - [Diagrama de Clases](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Clases.pdf)
-   - [Casos de Uso](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Modelos%20de%20Casos%20de%20uso.md)
-
-7. **Plantilla de Historias de Usuario**
-   - Épicas: Gestión de Usuarios, Gestión de Comisiones, Visualización de Reportes.
-   - Historias de Usuario (Sprint Backlog):
-     - US01: Registro y login de usuarios (TK01: Formulario validado en JS, TK02: Registro en MySQL)
-     - US02: Listado de comisiones por usuario (TK01: Consulta JOIN, TK02: Visualización en consola)
-     - US03: Actualización de perfil de usuario (TK01: CRUD Python, TK02: Validación de datos)
-   - Todas las US cumplen métodos **INVEST** y **SMART**.
+### **12/10/2025**
+| Integrante | Avance | Bloqueos |
+|-------------|---------|-----------|
+| Tomás | Finalizó Home y Galería | Validación responsive |
+| Ángel | Validaciones JS y favicon | Bug en evento onclick |
+| Verónica | Creación de tablas Usuarios, Roles, Comisiones | Validar constraints |
+| Tobias | CRUD de Usuarios y Comisiones | JOIN incorrecto |
+| Gonzalo | Vinculación de tareas con US | Ninguno |
+| Lanfranco | Seguimiento y revisión de commits | Ninguno |
 
 ---
 
-### Documentos del repositorio
-- Subida de **IEEE 830** en PDF.
-- Diagramas actualizados: DER, Clases y Relacional (PDF).
+### Sprint Review  
+
+### **Demo presentada (13/10/2025)**
+**Contenido:**  
+- Navegación funcional entre Home, Galería y Contacto.  
+- Validaciones JS en formularios de login y registro.  
+- Ejemplo funcional de envío de correo desde `contacto.html`.  
+- Backend con CRUD de comisiones y usuarios.  
+- Scripts SQL actualizados con relaciones JOIN.  
+
+**Video Review:**  
+[Ver presentación (Google Drive)](https://drive.google.com/file/d/1examplelink/view?usp=sharing)
 
 ---
 
-### Asignación de ISSUES y Milestones
-- Milestone Sprint 2 creado.
-- Ejemplo de asignación:
-  - Tomás: Issue #12 – Maquetado Home
-  - Ángel: Issue #13 – CSS y validaciones JS
-  - Verónica: Issue #14 – Base de datos Usuarios y Roles
-  - Tobias: Issue #15 – CRUD Python para login y registro
-  - Gonzalo: Issue #16 – Documentación y vinculación de US
-  - Lanfranco: Issue #17 – Seguimiento Kanban
-- Tareas técnicas TK vinculadas a cada US mediante checklist y **Linked Issues**.
+### Sprint Retrospective  
+
+| Integrante | Evaluación / Aprendizaje | Mejora propuesta |
+|-------------|--------------------------|------------------|
+| Tomás | Cumplió los objetivos del frontend. | Mejorar estructuración del CSS modular. |
+| Ángel | Avance sólido en validaciones JS. | Automatizar pruebas y optimizar DOM. |
+| Verónica | Base de datos estable. | Revisar normalización. |
+| Tobias | Backend funcional. | Documentar mejor los métodos Python. |
+| Gonzalo | Coordinación efectiva. | Aumentar revisión de PR diarios. |
+| Lanfranco | Kanban actualizado y claro. | Reuniones de seguimiento más breves. |
 
 ---
 
-### Kanban
-- Columnas: **Product Backlog**, **To Do**, **In Process**, **Finished**
-- Tablero actualizado diariamente con avances y bloqueos.
+### Novedades del equipo  
+- Se agregó **favicon** y se mejoró la semántica HTML.  
+- **Validaciones JS** funcionales en login, registro y contacto.  
+- Se integró un **ejemplo de envío de correo funcional** (simulado).  
+- **Refactor del backend**: nuevos módulos `repositorio_comision.py` y `servicio_comision.py`.  
+- **Documentación IEEE830** y **diagramas DER y de Clases** actualizados en PDF.  
 
 ---
 
-### Commits y control de versiones
-- Ramas utilizadas:
-  - `main` → producción
-  - `develop` → desarrollo colaborativo
-  - `feature/*` → tareas individuales
-- Convenciones aplicadas:
-  - Conventional Commits
-  - Pull Requests revisados antes de merge a `develop` o `main`
+### Documentación actualizada
+
+| Documento | Enlace |
+|------------|--------|
+| IEEE 830 – Requerimientos | [Ver PDF](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/IEEE830.pdf) |
+| Diseño y Documentación de Base de Datos | [Ver Markdown](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Dise%C3%B1o%20y%20Documentaci%C3%B3n%20de%20la%20Base%20de%20Datos.md) |
+| Diagrama DER | [Ver PDF](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/DER.pdf) |
+| Diagrama de Clases | [Ver PDF](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Clases.pdf) |
+| Modelos de Casos de Uso | [Ver Markdown](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Modelos%20de%20Casos%20de%20uso.md) |
 
 ---
 
-### Perfiles GitHub
-- Todos los integrantes actualizaron foto y sección de habilidades adquiridas durante la cursada.
+### Plantilla de Historias de Usuario – Sprint 2  
+
+[Historias de Usuario - Sprint 2](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Modelos%20de%20Casos%20de%20uso.md)
+
+### Entregables del Sprint 2
+ 
+- Frontend desplegado en GitHub Pages:  
+  🔗 [https://devcordoba.github.io/logisticom-2do-cuatrimestre/](https://devcordoba.github.io/logisticom-2do-cuatrimestre/)
+- Backend funcional con scripts SQL.  
+- Diagramas DER y de clases actualizados (PDF).  
+- Documento IEEE830 actualizado.  
+- Casos de uso documentados y enlazados.  
+- Registro completo de planning, dailys, review y retrospective en Wiki.
 
 ---
+
+**Sprint cerrado el:** 13/10/2025  

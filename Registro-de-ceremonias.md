@@ -213,6 +213,9 @@ El objetivo fue lograr un sistema estable, documentado y desplegado.
 
 ---
 
+###Documento de historias de usuario
+[Historias_de_Usuario_Sprint2.xlsx](https://github.com/user-attachments/files/22374514/Historias_de_Usuario_Sprint2.xlsx)
+
 ## Documentación actualizada
 
 | Documento | Enlace |

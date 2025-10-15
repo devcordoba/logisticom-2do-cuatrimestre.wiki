@@ -202,8 +202,7 @@ Consolidar el desarrollo **full stack**, completando frontend, backend, base de 
 
 ## Historias de Usuario – Sprint 2
 
- 
-[Historias_de_Usuario_Sprint2.xlsx](https://github.com/user-attachments/files/22374514/Historias_de_Usuario_Sprint2.xlsx)
+[Historias_de_Usuario_Sprint2.xlsx](https://github.com/user-attachments/files/22915546/Historias_de_Usuario_Sprint2.xlsx)
 
 ---
 

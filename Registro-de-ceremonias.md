@@ -133,11 +133,11 @@ Consolidar el desarrollo **full stack**, completando frontend, backend, base de 
 
 ---
 
-## Sprint Planning – 10/10/2025
+## Sprint Planning – 25/09/2025
 - Estructura full stack definida  
-- Tomás y Ángel: frontend  
-- Verónica y Tobias: backend y base de datos  
-- Gonzalo y Lanfranco: documentación, Kanban y control de versiones  
+- Tomás y Gonzalo: frontend  
+- Verónica y Lanfranco: backend y base de datos, documentación
+- Ángel: Kanban y control de versiones  
 - Fechas de revisión y checklist de entregables establecidos  
 - Issues y tareas (US/TK) vinculadas al milestone **Sprint 2**  
 
@@ -145,32 +145,30 @@ Consolidar el desarrollo **full stack**, completando frontend, backend, base de 
 
 ## Dailys
 
-### 11/10/2025
+### 01/10/2025
 | Integrante | Avance | Bloqueos |
 |------------|--------|-----------|
 | Tomás | Inicio del maquetado de Home y Contacto | Ninguno |
-| Ángel | Estilos CSS y pruebas Bootstrap | Ninguno |
-| Verónica | Configuración inicial de la base de datos | Ajuste de credenciales |
-| Tobias | Scripts Python para login y registro | Errores en rutas SQL |
-| Gonzalo | Revisión de Wiki e issues | Ninguno |
-| Lanfranco | Coordinación general y Kanban | Ninguno |
+| Ángel | Revisión de Wiki e issues | Ninguno |
+| Verónica | Configuración inicial de la base de datos | Ninguno |
+| Gonzalo | Estilos CSS y pruebas Bootstrap | Ninguno |
+| Lanfranco | Scripts Python para login y registro, Coordinación general | Ninguno |
 
 ### 12/10/2025
 | Integrante | Avance | Bloqueos |
 |------------|--------|-----------|
-| Tomás | Finalizó Home y Galería | Validación responsive |
-| Ángel | Validaciones JS y favicon | Bug en evento onclick |
-| Verónica | Creación de tablas Usuarios, Roles y Comisiones | Validar constraints |
-| Tobias | CRUD de Usuarios y Comisiones | JOIN incorrecto |
-| Gonzalo | Vinculación de tareas con US | Ninguno |
-| Lanfranco | Revisión de commits y seguimiento | Ninguno |
+| Tomás | Finalizó Home y Galería, Validación responsive | Ninguno |
+| Ángel | Bug en evento onclick | Ninguno |
+| Verónica | Vinculación de tareas con US | Ninguno |
+| Gonzalo | Validaciones JS y favicon | Ninguno |
+| Lanfranco | CRUD, Revisión de commits y seguimiento | Ninguno |
 
 ---
 
 ## Sprint Review – 13/10/2025
-- Navegación funcional entre Home, Galería y Contacto  
+- Navegación funcional del sitio web 
 - Validaciones JS en login, registro y contacto  
-- Envío de correo funcional (simulado)  
+- Envío de correo funcional  
 - Backend con CRUD de comisiones y usuarios  
 - Scripts SQL actualizados con JOIN  
 
@@ -182,19 +180,18 @@ Consolidar el desarrollo **full stack**, completando frontend, backend, base de 
 
 | Integrante | Evaluación / Aprendizaje | Mejora propuesta |
 |------------|--------------------------|-----------------|
-| Tomás | Desarrollo del frontend | Mejorar modularidad del CSS |
-| Ángel | Avance en validaciones JS | Optimizar DOM y pruebas |
+| Tomás | Desarrollo del frontend | Revisar responsive |
+| Ángel | Avance en validaciones JS | Validar errores JS |
 | Verónica | Base de datos estable | Revisar normalización |
-| Tobias | Backend funcional | Documentar métodos Python |
-| Gonzalo | Coordinación efectiva | Revisar PR diarios |
-| Lanfranco | Seguimiento claro del Kanban | Hacer reuniones más breves |
+| Gonzalo | Desarrollo Frontend | Mejorar modularidad del CSS |
+| Lanfranco | Backend Funcional | Documentar métodos Python |
 
 ---
 
 ## Novedades del equipo
 - Favicon agregado y mejora en semántica HTML  
 - Validaciones JS implementadas  
-- Ejemplo funcional de envío de correo (simulado)  
+- Ejemplo funcional de envío de correo
 - Refactor del backend: `repositorio_comision.py` y `servicio_comision.py`  
 - Documentación IEEE830, DER y Diagramas de Clases actualizados  
 

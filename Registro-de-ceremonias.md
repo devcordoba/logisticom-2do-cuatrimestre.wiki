@@ -174,7 +174,7 @@ Consolidar el desarrollo **full stack**, completando frontend, backend, base de 
 - Backend con CRUD de comisiones y usuarios  
 - Scripts SQL actualizados con JOIN  
 
-**Video Review:** [Ver presentación](https://drive.google.com/file/d/17K915wrF8k1_tRsVnbs6ySmPjRpMu11h/view)
+**Video Review:** [Ver presentación](https://drive.google.com/file/d/1tYe_OJZ4GCvz0HQC7iNa0E8W2Q2Te-pI/view?usp=sharing)
 
 ---
 

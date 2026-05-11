@@ -1,327 +1,218 @@
-# Mano a mano
+<div class="markdown-heading"><h1 class="heading-element">LogistiCom</h1><a id="user-content-logisticom" class="anchor" aria-label="Permalink: LogistiCom" href="https://github.com/devcordoba/logisticom-2do-cuatrimestre/wiki/Registro-de-ceremonias#logisticom"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div>
+<p>LogistiCom es un sistema de gestión para empresas que trabajan con <strong>comisiones de paquetería</strong>, permitiendo la visualización organizada de datos, administración diaria, trazabilidad de envíos y control financiero básico.</p>
+<div class="markdown-heading"><h2 class="heading-element">Alcance del sistema</h2><a id="user-content-alcance-del-sistema" class="anchor" aria-label="Permalink: Alcance del sistema" href="https://github.com/devcordoba/logisticom-2do-cuatrimestre/wiki/Registro-de-ceremonias#alcance-del-sistema"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div>
+<ul>
+<li>Gestión de usuarios y conductores</li>
+<li>Registro, modificación y eliminación de vehículos</li>
+<li>Registro de viajes y cálculo de comisiones</li>
+<li>Gestión de ingresos, egresos y carteras</li>
+<li>Registro y consulta de mantenimientos de vehículos</li>
+<li>Plataforma web y app multiplataforma para conductores</li>
+</ul>
+<p>El sistema consta de dos módulos principales:</p>
+<ol>
+<li>
+<strong>Web App – Administración:</strong> Panel central para supervisión y gestión</li>
+<li>
+<strong>App Multiplataforma – Conductores:</strong> Registro de viajes y visualización de comisiones</li>
+</ol>
+<hr>
+<div class="markdown-heading"><h2 class="heading-element">Equipo de desarrollo</h2><a id="user-content-equipo-de-desarrollo" class="anchor" aria-label="Permalink: Equipo de desarrollo" href="https://github.com/devcordoba/logisticom-2do-cuatrimestre/wiki/Registro-de-ceremonias#equipo-de-desarrollo"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div>
 
-Mano a mano es una plataforma web que conecta voluntarios con organizaciones sociales o viceversa, permitiendo la publicación de oportunidades, postulación de interesados.
+Nombre | Rol
+-- | --
+Tomás Agustín Huespe | Developer
+Ángel Nicolás Rivero | Developer
+Verónica Analía Gagliardi | Developer
+Tobias Molina | Developer
+Gonzalo Nicolás Quiroga | Product Owner / Developer
+Lanfranco Darel Caballero | Scrum Master / Developer
 
-## Alcance del sistema
-- Registro de usuarios con roles (voluntario / organización)
-- Publicación, edición y administración de oportunidades de voluntariado
-- Exploración de convocatorias activas con causas y disponibilidad
-- Postulación a oportunidades y gestión de estados
-- Mensajería entre organizaciones y voluntarios
+
+<hr>
+<div class="markdown-heading"><h2 class="heading-element">Entregables del Sprint 2</h2><a id="user-content-entregables-del-sprint-2" class="anchor" aria-label="Permalink: Entregables del Sprint 2" href="https://github.com/devcordoba/logisticom-2do-cuatrimestre/wiki/Registro-de-ceremonias#entregables-del-sprint-2"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div>
+<ul>
+<li>Frontend desplegado: <a href="https://devcordoba.github.io/logisticom-2do-cuatrimestre/" rel="nofollow">GitHub Pages</a>
+</li>
+<li>Backend funcional con scripts SQL actualizados</li>
+<li>Diagramas DER y de clases (PDF)</li>
+<li>Documento IEEE830 revisado</li>
+<li>Casos de uso documentados y vinculados</li>
+</ul>
+<p><strong>Sprint cerrado:</strong> 13/10/2025</p>LogistiCom
+
+LogistiCom es un sistema de gestión para empresas que trabajan con comisiones de paquetería, permitiendo la visualización organizada de datos, administración diaria, trazabilidad de envíos y control financiero básico.
+Alcance del sistema
+
+    Gestión de usuarios y conductores
+    Registro, modificación y eliminación de vehículos
+    Registro de viajes y cálculo de comisiones
+    Gestión de ingresos, egresos y carteras
+    Registro y consulta de mantenimientos de vehículos
+    Plataforma web y app multiplataforma para conductores
 
 El sistema consta de dos módulos principales:
 
-1. **API REST – Backend Django:** Modelos, lógica de negocio, autenticación por token y endpoints CRUD
-2. **SPA – Frontend Angular:** Interfaz de usuario dashboard y formularios interactivos
+    Web App – Administración: Panel central para supervisión y gestión
+    App Multiplataforma – Conductores: Registro de viajes y visualización de comisiones
 
----
-
-## Equipo de desarrollo
-
-| Nombre | Rol |
-|--------|-----|
-| Gonzalo Quiroga | Scrum Master / Developer |
-| Lanfranco Darel Caballero | Product Owner / Developer |
-| Pilar Molina | Developer |
-| Lucas Monzón | Developer |
-| Ivo Konstantinow | Developer |
-
----
-
-## Tecnologías
-- **Frontend:** Angular 21, Bootstrap 5
-- **Backend:** Python, Django, Django REST Framework
-- **Base de datos:** MySQL
-- **Control de versiones:** GitHub
-- **Gestión ágil:** GitHub Issues / Projects (Kanban)
----
-
-# Sprint 0 – Planificación
-
-## Objetivo
-Preparar la base del proyecto: definición del problema, documentación inicial, setup del repositorio, modelo de datos y organización del equipo.
-
----
-
-## Product Backlog (referencia)
-Las historias de usuario están definidas y cargadas como Issues en GitHub. Se organizan en los siguientes bloques:
-
-- Sprint 0 – Planificación y setup
-- Sprint 1 – Autenticación, modelos y estructura base, CRUD completo, panel integrado
-
----
-
-## Sprint Backlog – Sprint 0
-
-### 1. Definición del problema
-- [x] Lluvia de ideas individuales sobre problemáticas del entorno
-- [x] Agrupación por categorías y detección de patrones
-- [x] Evaluación de viabilidad (impacto, validación, complejidad, valor social)
-- [x] Priorización por consenso y definición del pain point
-
-### 2. Documentación inicial
-- [x] Redactar situación problemática y solución propuesta
-- [x] Definir listado de requerimientos funcionales y no funcionales
-- [x] Escribir `README.md` con descripción, instalación y stack
-- [x] Elaborar historias de usuario iniciales (HU01–HU05)
-
-### 3. Modelado
-- [x] Diseñar **DER (Diagrama Entidad-Relación)** con Mermaid
-- [x] Definir **modelo relacional** con tipos, claves y restricciones
-- [x] Crear script MySQL (ej: `manoamano.sql`)
-
-### 4. Organización del equipo
-- [x] Crear repositorio GitHub y estructura de carpetas
-- [x] Configurar tablero
-- [x] Asignar roles iniciales del equipo
-- [x] Registrar actas de reunión
-
----
-
-## Entregables de las ceremonias
-
-| Ceremonia | Entregable |
-|-----------|------------|
-| Sprint Planning | Sprint Backlog registrado, tareas asignadas en kanban |
-| Daily Scrum | Registro breve de avances y bloqueos |
-| Sprint Review | Logros documentados y demostración de artefactos |
-| Sprint Retrospective | Registro de feedback y plan de mejoras |
-
----
-
-## Sprint 0 – Síntesis de la reunión
-
-**Reunión N.° 1 — Viernes 17 de marzo de 2026 — 22:00 hs — Virtual**
-
-Participantes: Gonzalo Quiroga, Lanfranco Darel Caballero, Lucas Monzón, Pilar Molina, Ivo Konstantinow.
-
-Se definieron los bloques de trabajo: **Definición del problema, Documentación inicial, Modelado y Organización del equipo.**
-
-**Decisiones tomadas:**
-- Definir como problema principal la dificultad para encontrar oportunidades de voluntariado
-- Nombre del proyecto: **Mano a mano**
-- Asignación de tareas iniciales por integrante
-
-**Tareas asignadas:**
-
-| Integrante | Tarea |
-|-----------|-------|
-| Gonzalo Quiroga | Redactar borrador de situación problemática |
-| Lanfranco Darel Caballero | Consolidar pain points relevados por el equipo |
-| Lucas Monzón | Crear repositorio y estructura inicial |
-| Pilar Molina | Configurar tablero Kanban en GitHub Projects e invitar al equipo |
-| Ivo Konstantinow | Investigar referentes y plataformas similares |
-
-**Resultados esperados:**
-- Documento de situación problemática y solución propuesta
-- `README.md` inicial
-- DER y modelo relacional completo
-- Tablero Kanban en GitHub Projects operativo con tareas organizadas por prioridad
-- Backlog inicial con historias de usuario (HU01–HU05)
-
----
-
-# Sprint 1 – Desarrollo Inicial
-
-## Objetivo
-Implementar la estructura base del proyecto: backend con modelos y API REST, frontend con páginas principales, autenticación con token y documentación técnica.
-
----
-
-## Sprint Planning — Martes 21 de abril de 2026 — 20:00 hs — Virtual
-
-Participantes: Lucas Monzón, Gonzalo Quiroga, Pilar Molina, Lanfranco Darel Caballero, Ivo Konstantinow.
-
-- Estructura full stack definida: **Angular 21 (SPA) + Django 6 (API REST) + MySQL**
-- Lucas Monzón: backend (modelos, ViewSets, auth, migraciones)
-- Lanfranco Darel Caballero: frontend (layout, navbar, footer, estilos Bootstrap)
-- Gonzalo Quiroga: frontend (páginas Inicio y Login, formularios)
-- Pilar Molina: requisitos IEEE 830, historias de usuario con criterios Gherkin
-- Ivo Konstantinow: validaciones funcionales, revisión de criterios de aceptación
-- Adopción de GitHub Projects (Kanban) como herramienta principal de seguimiento
-- Issues y tareas vinculadas al Sprint 1
-
-### Bloques de trabajo
-
-1. **Backend:** Modelos Django (PerfilUsuario, Organizacion, OportunidadVoluntariado, Postulacion, Mensaje), serializers, ViewSets CRUD, endpoints de autenticación (login/logout/me) con token DRF
-2. **Frontend:** SPA Angular con páginas Inicio (hero + registro), Login, Panel y Quiénes somos; navbar responsive con estado de sesión; footer; routing con lazy loading
-3. **Base de datos:** Migración inicial, script DDL MySQL, DER documentado con Mermaid
-4. **Documentación:** Especificación IEEE 830 (`docs/requisitos.md`), actualización del README, DER y modelo relacional
-
----
-
-## Dailys
-
-### 28/04/2026
-| Integrante | Avance | Bloqueos |
-|------------|--------|----------|
-| Lucas | Modelos Django creados, migración inicial ejecutada, ViewSets básicos | Ninguno |
-| Lanfranco | Estructura Angular generada, navbar y footer con Bootstrap | Ninguno |
-| Gonzalo | Página de inicio con hero informativo y formulario de registro | Ninguno |
-| Pilar | Borrador de requisitos IEEE 830 con RF01–RF05 y RNF01–RNF03 | Ninguno |
-| Ivo | Revisión de criterios de aceptación de HU01–HU05 | Ninguno |
-
-### 05/05/2026
-| Integrante | Avance | Bloqueos |
-|------------|--------|----------|
-| Lucas | Auth con token DRF funcional (login/logout/me), healthcheck, serializers completos | Configuración CORS inicial |
-| Lanfranco | Página Login con validaciones, paleta de colores CSS custom properties | Ninguno |
-| Gonzalo | Validaciones de formulario registro, integración con `POST /api/usuarios/` | Ninguno |
-| Pilar | Trazabilidad RF → HU completada, documento IEEE con 14 RF y 6 RNF | Ninguno |
-| Ivo | Pruebas manuales de registro y login, verificación de mensajes de error | Ninguno |
-
----
-
-## Sprint Review — 09/05/2026
-
-**Resultados demostrados:**
-- Registro de usuario funcional desde página de inicio con validaciones cliente + servidor
-- Login/logout con token DRF; interceptor Angular agrega cabecera `Authorization: Token`
-- Guard de ruta: usuario autenticado no accede a `/login` (redirige a `/panel`)
-- API REST operativa con 6 ViewSets CRUD + endpoints auth + healthcheck
-- Navegación SPA funcional: `/inicio`, `/login`, `/panel`, `/nosotros`
-- Navbar responsive con indicación de sesión (nombre de usuario / botón salir)
-- Modelo de datos completo migrado a MySQL (5 tablas + auth_user)
-- Documentación IEEE 830 con 14 RF, 6 RNF y 14 HU con criterios Gherkin
-
----
-
-## Sprint Retrospective
-
-| Integrante | Evaluación / Aprendizaje | Mejora propuesta |
-|------------|--------------------------|------------------|
-| Lucas | API REST operativa con Django + DRF, auth con token funcionando | Agregar permisos granulares por rol en ViewSets |
-| Lanfranco | Layout responsive con Bootstrap, paleta de colores coherente | Mejorar accesibilidad y contraste en componentes |
-| Gonzalo | Formularios con validación reactiva en Angular | Unificar manejo de errores de API en un solo servicio |
-| Pilar | Documentación IEEE completa con trazabilidad RF → HU | Incluir criterios de aceptación más específicos para mensajería |
-| Ivo | Pruebas manuales revelaron inconsistencias en mensajes de error | Crear checklist de validación por historia de usuario |
-
----
-
-# Sprint 2 – Construcción del Panel Integrado
-
-**Período:** Mayo 2026
-
-## Objetivo
-Consolidar el desarrollo **full stack**, completando el panel integrado con CRUD de organizaciones, oportunidades, postulaciones y mensajería; dockerización del proyecto y documentación final.
-
----
-
-## Sprint Planning — 10/05/2026
-
-- Panel integrado con 7 pestañas como objetivo central del sprint
-- Lucas Monzón: backend (bandeja de mensajes, filtros en ViewSets, Docker Compose)
-- Lanfranco Darel Caballero: frontend (componentes del panel: organizaciones, publicar oferta, postulantes)
-- Gonzalo Quiroga: frontend (feed de oportunidades, postulaciones, mensajería con chat burbujas)
-- Pilar Molina: documentación Actividad 3, actualización de requisitos y backlog
-- Ivo Konstantinow: pruebas funcionales end-to-end del panel, coherencia documental
-- Issues y tareas vinculadas al Sprint 2
-- Fechas de revisión y checklist de entregables establecidos
-
----
-
-## Dailys
-
-### 12/05/2026
-| Integrante | Avance | Bloqueos |
-|------------|--------|----------|
-| Lucas | Docker Compose con 3 servicios (db, backend, frontend), scripts setup Linux/Windows | Ninguno |
-| Lanfranco | Componente de organizaciones con formulario alta/edición, validación de URL sitio web | Ninguno |
-| Gonzalo | Feed de oportunidades activas con tarjetas Bootstrap, botón Postularme | Ninguno |
-| Pilar | Documento Actividad 3 — secciones 1 a 4 (contexto, viabilidad, alcance, SMART) | Ninguno |
-| Ivo | Verificación de flujo registro → login → panel sin errores | Ninguno |
-
-### 19/05/2026
-| Integrante | Avance | Bloqueos |
-|------------|--------|----------|
-| Lucas | Endpoint bandeja mensajes, filtros query params en oportunidades y postulaciones | Ninguno |
-| Lanfranco | Formulario publicar oferta con 27 categorías de tipo actividad, selector de organización | Ninguno |
-| Gonzalo | Sistema de mensajería con hilos contextuales y chat burbujas, sección postulantes | Ninguno |
-| Pilar | Documento Actividad 3 completo — secciones 5 a 9 (requisitos, stakeholders, HU, bibliografía) | Ninguno |
-| Ivo | Pruebas de CRUD organizaciones y oportunidades, verificación de constraint duplicados en postulaciones | Ninguno |
-
----
-
-## Sprint Review — 23/05/2026
-
-**Resultados demostrados:**
-- Panel integrado funcional con 7 pestañas: Oportunidades, Mis postulaciones, Mis publicaciones, Postulantes, Mensajes, Mis organizaciones, Publicar oferta
-- CRUD completo de organizaciones vinculadas al usuario propietario
-- CRUD de oportunidades con campos completos (título, descripción, ubicación, causa, tipo actividad, disponibilidad, requisitos, cupos, fecha, activa)
-- Postulación con validación de duplicados (constraint unique voluntario+oportunidad)
-- Gestión de estados de postulación (PEN/ACE/REC) desde vista de postulantes
-- Mensajería contextual con bandeja de recibidos/enviados por usuario
-- Selector staff para inspección de datos en modo demo
-- Dockerización completa: `docker-compose.yml` con MySQL 8 + Django + Angular
-- Documentación actualizada: Actividad 3, requisitos IEEE 830, DER, esquema SQL
-
----
-
-## Sprint Retrospective
-
-| Integrante | Evaluación / Aprendizaje | Mejora propuesta |
-|------------|--------------------------|------------------|
-| Lucas | Dockerización del proyecto y API completa con bandeja de mensajes | Implementar filtros avanzados (ubicación, causa) como query params GET |
-| Lanfranco | Componentes Angular standalone con signals para estado reactivo | Mejorar UX en formularios largos (publicar oferta) con pasos o acordeón |
-| Gonzalo | Chat con hilos contextuales y gestión de pestañas dinámicas | Agregar notificaciones visuales de mensajes nuevos |
-| Pilar | Documentación completa alineada a consigna con trazabilidad RF → HU → CA | Vincular Issues de GitHub con milestones por sprint |
-| Ivo | Cobertura manual de flujos principales sin errores bloqueantes | Incorporar tests unitarios en backend (al menos modelos y serializers) |
-
----
-
-## Novedades del equipo
-- Paleta de colores personalizada via CSS custom properties (magenta, orange, blue, green, lavender)
-- Selector de usuario staff para modo demo/inspección
-- Interceptor HTTP funcional con exclusión de ruta de login
-- Guard de ruta `guestGuard` para evitar acceso a login con sesión activa
-- Constraint de base de datos para postulaciones únicas (voluntario + oportunidad)
-- Endpoint custom `bandeja` para mensajería (recibidos + enviados en una sola consulta)
-- Scripts de setup interactivos para Docker en Linux (`setup.linux.sh`) y Windows (`setup.windows.bat`)
-
----
-
-## Historias de Usuario – Referencia por Sprint
-
-| Sprint | Historias incluidas |
-|--------|-------------------|
-| Sprint 0 | Definición del problema, pain points, backlog inicial (HU01–HU05 EV1) |
-| Sprint 1 | US-01 Registro, US-02 Login/Logout, US-04 Feed oportunidades, HU-10 Navegación, HU-12 Interceptor token |
-| Sprint 2 | US-03 Gestión organización, US-05 Publicar oportunidades, US-06 Postulaciones, US-07 Mensajería, HU-13 Panel integrado |
-
----
-
-## Documentación actualizada
-
-| Documento | Ubicación |
-|-----------|-----------|
-| Actividad 3 — Documentación inicial de proyecto | [`docs/actividad-3-documentacion-inicial-proyecto.md`](./actividad-3-documentacion-inicial-proyecto.md) |
-| Especificación IEEE 830 — Requisitos | [`docs/requisitos.md`](./requisitos.md) |
-| DER y Modelo Relacional | [`docs/DER_Y_MODELO_RELACIONAL.md`](./DER_Y_MODELO_RELACIONAL.md) |
-| Esquema SQL MySQL | [`docs/mysql_schema_manoamano.sql`](./mysql_schema_manoamano.sql) |
-| README — Instalación y endpoints | [`README.md`](../README.md) |
-
----
-
-## Entregables del Sprint 2
-- API REST funcional con 6 ViewSets CRUD + auth + healthcheck + bandeja
-- SPA Angular con 4 páginas y panel integrado de 7 pestañas
-- Base de datos MySQL normalizada con 5 tablas de dominio + auth_user
-- Dockerización completa (3 servicios)
-- Documentación Actividad 3 (viabilidad, alcance, SMART, RF/RNF, stakeholders, HU)
-- Especificación IEEE 830 con 14 RF, 6 RNF y 14 HU
-- DER, modelo relacional y script DDL actualizados
-- Backlog con Issues en GitHub
-
-**Sprint cerrado:** 23/05/2026
-
----
-
-## Enlaces del proyecto
-
-| Recurso | URL |
-|---------|-----|
-| Repositorio GitHub | <https://github.com/devcordoba/mano-a-mano> |
-| GitHub Projects (Kanban) |  |
-| GitHub Issues |  |
-
----
+Equipo de desarrollo
+Nombre 	Rol
+Tomás Agustín Huespe 	Developer
+Ángel Nicolás Rivero 	Developer
+Verónica Analía Gagliardi 	Developer
+Tobias Molina 	Developer
+Gonzalo Nicolás Quiroga 	Product Owner / Developer
+Lanfranco Darel Caballero 	Scrum Master / Developer
+Tecnologías
+
+    Lenguajes y herramientas: Python, CSS, HTML, XAMPP, Docker
+    Base de datos: MySQL
+    Control de versiones: GitHub
+
+Sprint 0 – Planificación
+Objetivo
+
+Preparar la base del proyecto: documentación inicial, setup del repositorio, modelos y organización en GitHub (Kanban, Issues, Milestones)
+Product Backlog (referencia)
+
+Las historias de usuario ya están definidas y cargadas como issues. Se organizarán en milestones según módulos:
+
+    Sprint 0
+    MVP Administración
+    Gestión de Mantenimiento
+    Finanzas
+    App Conductores – Viajes
+    App Conductores – Comisiones
+
+Sprint Backlog – Sprint 0
+1. Documentación inicial
+
+    Redactar documento de requisitos IEEE 830
+    Escribir README.md con descripción, instalación y stack
+
+2. Modelado
+
+    Crear Diagrama de Clases UML (versión inicial)
+    Definir DER (Diagrama Entidad-Relación) de la base de datos
+
+3. Organización en GitHub
+
+    Configurar Project Kanban (columnas: Backlog, To Do, In Progress, Done)
+    Cargar issues (ya disponibles)
+    Agrupar por Milestones (MVP Administración, Finanzas, etc.)
+    Asignar responsables iniciales
+
+Entregables de las ceremonias
+Ceremonia 	Entregable
+Sprint Planning 	Sprint Backlog registrado en Wiki, tareas asignadas
+Daily Scrum 	Registro breve diario de avances y bloqueos en Wiki o Kanban
+Sprint Review 	Video demostrativo (5–10 min) y logros documentados
+Sprint Retrospective 	Registro de feedback y plan de mejoras
+Sprint 0 – Síntesis de la reunión
+
+Se definieron cuatro bloques de trabajo: Documentación inicial, Modelado, Organización en GitHub y Configuración del tablero Kanban
+
+Resultados esperados:
+
+    Documento de requisitos IEEE 830
+    README.md inicial
+    Diagramas de clases y DER
+    Tablero Kanban operativo con issues organizadas por milestone
+
+Sprint 1 – Desarrollo Inicial
+Objetivo
+
+Comenzar el desarrollo del frontend y la persistencia de datos en el backend mediante consola
+Bloques de trabajo
+
+    Frontend: Sitio web navegable con Home, Servicios/Productos y Contacto, aplicando CSS y Bootstrap con diseño responsive
+    Backend: Registro y login con roles (usuario y administrador), gestión de usuarios y ejecución por consola
+    Base de datos: Diseño lógico y físico de las entidades (Usuarios, Roles, Comisiones), script SQL y documentación DER y de clases
+
+Resultados esperados
+
+    Sitio web funcional y responsive
+    Backend operativo con registro y login
+    Base de datos MySQL normalizada y documentada
+    Diagramas actualizados y documentación consolidada
+
+Documento de historias de usuario:
+[Historias_de_Usuario_Sprint1.xlsx](https://github.com/user-attachments/files/22374514/Historias_de_Usuario_Sprint1.xlsx)
+Videos del Sprint 0
+
+Daily: [Ver en Google Drive](https://drive.google.com/file/d/1v9q63MRm3SBd90xPphJcDNpB3wvCRrLL/view?usp=sharing)
+Review: [Ver en Google Drive](https://drive.google.com/file/d/1uJQ2LoecCYvSO6GUpc8BxTyT0-zZTa3a/view?usp=sharing)
+Sprint 2 – Construcción Final del Proyecto Web
+
+Periodo: Octubre 2025
+Objetivo
+
+Consolidar el desarrollo full stack, completando frontend, backend, base de datos y documentación IEEE 830.
+Sprint Planning – 25/09/2025
+
+    Estructura full stack definida
+    Tomás y Gonzalo: frontend
+    Verónica y Lanfranco: backend y base de datos, documentación
+    Ángel: Kanban y control de versiones
+    Fechas de revisión y checklist de entregables establecidos
+    Issues y tareas (US/TK) vinculadas al milestone Sprint 2
+
+Dailys
+01/10/2025
+Integrante 	Avance 	Bloqueos
+Tomás 	Inicio del maquetado de Home y Contacto 	Ninguno
+Ángel 	Revisión de Wiki e issues 	Ninguno
+Verónica 	Configuración inicial de la base de datos 	Ninguno
+Gonzalo 	Estilos CSS y pruebas Bootstrap 	Ninguno
+Lanfranco 	Scripts Python para login y registro, Coordinación general 	Ninguno
+12/10/2025
+Integrante 	Avance 	Bloqueos
+Tomás 	Finalizó Home y Galería, Validación responsive 	Ninguno
+Ángel 	Bug en evento onclick 	Ninguno
+Verónica 	Vinculación de tareas con US 	Ninguno
+Gonzalo 	Validaciones JS y favicon 	Ninguno
+Lanfranco 	CRUD, Revisión de commits y seguimiento 	Ninguno
+Sprint Review – 13/10/2025
+
+    Navegación funcional del sitio web
+    Validaciones JS en login, registro y contacto
+    Envío de correo funcional
+    Backend con CRUD de comisiones y usuarios
+    Scripts SQL actualizados con JOIN
+
+Video Review: [Ver presentación](https://drive.google.com/file/d/1tYe_OJZ4GCvz0HQC7iNa0E8W2Q2Te-pI/view?usp=sharing)
+Sprint Retrospective
+Integrante 	Evaluación / Aprendizaje 	Mejora propuesta
+Tomás 	Desarrollo del frontend 	Revisar responsive
+Ángel 	Avance en validaciones JS 	Validar errores JS
+Verónica 	Base de datos estable 	Revisar normalización
+Gonzalo 	Desarrollo Frontend 	Mejorar modularidad del CSS
+Lanfranco 	Backend Funcional 	Documentar métodos Python
+Novedades del equipo
+
+    Favicon agregado y mejora en semántica HTML
+    Validaciones JS implementadas
+    Ejemplo funcional de envío de correo
+    Refactor del backend: repositorio_comision.py y servicio_comision.py
+    Documentación IEEE830, DER y Diagramas de Clases actualizados
+
+Historias de Usuario – Sprint 2
+
+[Historias_de_Usuario_Sprint2.xlsx](https://github.com/user-attachments/files/22915546/Historias_de_Usuario_Sprint2.xlsx)
+Documentación actualizada
+Documento 	Enlace
+IEEE 830 – Requerimientos 	[DOCX](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Documento%20IEEE%20830.docx) - [PDF](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Documento%20IEEE%20830.pdf)
+Diseño y Documentación de la Base de Datos 	[Markdown](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Dise%C3%B1o%20y%20Documentaci%C3%B3n%20de%20la%20Base%20de%20Datos.md)
+Diagrama DER 	[PDF](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/diagramas/Diagrama%20entidad-relaci%C3%B3n.pdf)
+Diagrama de Clases 	[PDF](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/diagramas/Diagrama%20de%20clases.pdf)
+Modelos de Casos de Uso 	[Markdown](https://github.com/devcordoba/logisticom-2do-cuatrimestre/blob/main/documentaci%C3%B3n/Modelos%20de%20Casos%20de%20uso.md)
+Entregables del Sprint 2
+
+    Frontend desplegado: [GitHub Pages](https://devcordoba.github.io/logisticom-2do-cuatrimestre/)
+    Backend funcional con scripts SQL actualizados
+    Diagramas DER y de clases (PDF)
+    Documento IEEE830 revisado
+    Casos de uso documentados y vinculados
+
+Sprint cerrado: 13/10/2025
